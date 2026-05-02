@@ -1,0 +1,1 @@
+{"uuid": "cdfe1013-b8e5-462d-8687-6ba0c3026f44", "children": ["892fd1e7-f6fc-4868-896b-0119745a4679"], "befores": [{"name": "auth_token", "status": "passed", "steps": [{"name": "Выполнить логин для получения токена", "status": "passed", "start": 1777743393023, "stop": 1777743393406}], "start": 1777743393023, "stop": 1777743393408}], "start": 1777743393023, "stop": 1777743393681}

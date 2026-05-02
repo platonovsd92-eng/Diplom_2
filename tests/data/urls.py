@@ -1,7 +1,7 @@
 BASE_URL = "https://stellarburgers.education-services.ru"
 
 class Endpoints:
-    REGISTER = "/api/auth/register"
-    LOGIN = "/api/auth/login"
-    ORDERS = "/api/orders"
+    REGISTER = f"{BASE_URL}/api/auth/register"
+    LOGIN = f"{BASE_URL}/api/auth/login"
+    ORDERS = f"{BASE_URL}/api/orders"
     
