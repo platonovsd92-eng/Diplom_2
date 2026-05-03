@@ -1,0 +1,1 @@
+{"uuid": "5ec3a1e1-9f00-4bda-9e72-c3730b6a50f9", "children": ["07de3310-ce25-4a66-b9fa-084f27f7ed62"], "befores": [{"name": "registered_user", "status": "passed", "steps": [{"name": "Зарегистрировать пользователя", "status": "passed", "start": 1777743393711, "stop": 1777743394063}], "start": 1777743393711, "stop": 1777743394065}], "start": 1777743393711, "stop": 1777743394769}
